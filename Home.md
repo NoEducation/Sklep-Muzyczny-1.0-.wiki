@@ -1,0 +1,1 @@
+Aplikacja na którą teraz spoglądasz zostła napisana w ASP.NET MV5. Każde większe sprawdzone zmiany były dodawane do repozytorium na visual studio online przez team service. Aplikacja nie jest jeszcze skończona, w planach jest dodanie funkcji administracyjnych strony oraz dokładnych szczegółów o aplikacji.
